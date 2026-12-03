@@ -26,6 +26,18 @@ allRates.forEach((rate, i) => {
 if (!taxrates) taxrates = allRates[allRates.length - 1];
 
 /**
+ * Rate table entries for a city that spans more than one county,
+ * keyed as "CITY/COUNTY" (optionally with " RTA" / " NON-RTA").
+ */
+function splitCityRates (city) {
+    if (!city || !taxrates) return [];
+    const prefix = city.trim().toUpperCase() + '/';
+    return Object.keys(taxrates)
+        .filter(key => key.toUpperCase().startsWith(prefix) && taxrates[key] && taxrates[key].totalTaxRate)
+        .map(key => ({ location: key, totalTaxRate: taxrates[key].totalTaxRate, rate: taxrates[key] }));
+}
+
+/**
  * Calculate tax for a given order
  */
 function taxForOrder (params, cb) {
@@ -79,7 +91,8 @@ function taxForOrder (params, cb) {
         if (amount) {
             if (obj.totalTaxRate) { // If we have a tax rate
                 obj.rate = obj.totalTaxRate;
-                obj.inferred = false;
+                // A split city's rate is our best guess, not a confirmed match
+                obj.inferred = !!obj.multipleJurisdictions;
 
             } else { // Fallback behavior: charge the 10.25% (maximum) rate for unspecified WA orders. You will need to refund this later.
                 obj.inferredRate = 0.1025;
@@ -122,6 +135,18 @@ function taxForOrder (params, cb) {
         } else if (taxrates && taxrates[obj.city.toUpperCase()]) {
             obj = Object.assign(obj, taxrates[obj.city.toUpperCase()]);
             obj.taxLocaleString = obj.city;
+            afterSettled();
+
+        // City split across counties (e.g. "BOTHELL/KING" and "BOTHELL/SNOHOMISH").
+        // A ZIP code alone can't tell us which side the buyer is on, so use the
+        // highest candidate rate to avoid under-collecting, and flag it as inferred.
+        } else if (taxrates && splitCityRates(obj.city).length) {
+            const candidates = splitCityRates(obj.city);
+            const highest = candidates.reduce((a, b) => (b.totalTaxRate > a.totalTaxRate ? b : a));
+            obj = Object.assign(obj, highest.rate);
+            obj.taxLocaleString = highest.location;
+            obj.multipleJurisdictions = true;
+            obj.candidateLocations = candidates.map(c => ({ location: c.location, totalTaxRate: c.totalTaxRate }));
             afterSettled();
 
         // Lookup county if mapquestKey provided
