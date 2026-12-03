@@ -78,3 +78,29 @@ taxForOrder({
     logJSON(data);
     clear(5);
 });
+
+// Cities split across counties (Bothell, Auburn, Pacific, Milton) have no plain
+// city entry in the rate table. They should use the highest county rate and be
+// flagged as inferred, not fall through to the flat 10.25% fallback.
+const assert = require('assert');
+[
+    { zip: 98012, city: 'Bothell', expectedLocation: 'BOTHELL/SNOHOMISH' },
+    { zip: 98001, city: 'Auburn', expectedLocation: 'AUBURN/KING RTA' },
+].forEach(({ zip, city, expectedLocation }) => {
+    taxForOrder({ amount: 100, zip }, function (data) {
+        assert.strictEqual(data.taxLocaleString, expectedLocation, city + ': picked ' + data.taxLocaleString);
+        assert.strictEqual(data.rate, data.totalTaxRate, city + ': rate should come from the table');
+        assert.strictEqual(data.inferred, true, city + ': split city rate should be flagged as inferred');
+        assert.strictEqual(data.multipleJurisdictions, true);
+        assert.ok(data.candidateLocations.length >= 2, city + ': should list every candidate');
+        console.log('OK split city', city, zip, data.taxLocaleString, data.rate);
+    });
+});
+
+// A city with a single entry is unchanged
+taxForOrder({ amount: 100, zip: 98101 }, function (data) {
+    assert.strictEqual(data.taxLocaleString, 'Seattle');
+    assert.strictEqual(data.inferred, false);
+    assert.strictEqual(data.multipleJurisdictions, undefined);
+    console.log('OK single city Seattle', data.rate);
+});
