@@ -29191,5 +29191,3644 @@ module.exports = [
         "effectiveDate": "20261001",
         "expirationDate": "20261231"
       }
+    },
+    {
+      "expires": "2027-04-01T07:00:00.000Z",
+      "ADAMS COUNTY": {
+        "locationCode": 100,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HATTON": {
+        "locationCode": 101,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LIND": {
+        "locationCode": 102,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OTHELLO": {
+        "locationCode": 103,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RITZVILLE": {
+        "locationCode": 104,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WASHTUCNA": {
+        "locationCode": 105,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ASOTIN COUNTY": {
+        "locationCode": 200,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ASOTIN": {
+        "locationCode": 201,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLARKSTON": {
+        "locationCode": 202,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BENTON COUNTY": {
+        "locationCode": 300,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BENTON": {
+        "locationCode": 301,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KENNEWICK": {
+        "locationCode": 302,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PROSSER": {
+        "locationCode": 303,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RICHLAND": {
+        "locationCode": 304,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WEST RICHLAND": {
+        "locationCode": 305,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BENTON-PTBA": {
+        "locationCode": 333,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHELAN COUNTY": {
+        "locationCode": 400,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CASHMERE": {
+        "locationCode": 401,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHELAN": {
+        "locationCode": 402,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ENTIAT": {
+        "locationCode": 403,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LEAVENWORTH": {
+        "locationCode": 404,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WENATCHEE": {
+        "locationCode": 405,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLALLAM COUNTY": {
+        "locationCode": 500,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FORKS": {
+        "locationCode": 501,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PORT ANGELES": {
+        "locationCode": 502,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SEQUIM": {
+        "locationCode": 503,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "JAMESTOWN TRIBE - CLALLAM COUNTY": {
+        "locationCode": 507,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLARK COUNTY": {
+        "locationCode": 600,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BATTLE GROUND": {
+        "locationCode": 601,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CAMAS": {
+        "locationCode": 602,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LA CENTER": {
+        "locationCode": 603,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RIDGEFIELD": {
+        "locationCode": 604,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "VANCOUVER": {
+        "locationCode": 605,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WASHOUGAL": {
+        "locationCode": 606,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "YACOLT": {
+        "locationCode": 607,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COWLITZ TRIBE - CLARK COUNTY": {
+        "locationCode": 609,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COWLITZ TRIBE - LA CENTER": {
+        "locationCode": 611,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLARK-PTBA": {
+        "locationCode": 666,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLUMBIA COUNTY": {
+        "locationCode": 700,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DAYTON": {
+        "locationCode": 701,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STARBUCK": {
+        "locationCode": 702,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COWLITZ COUNTY": {
+        "locationCode": 800,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.013,
+        "rta": 0,
+        "totalTaxRate": 0.078,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CASTLE ROCK": {
+        "locationCode": 801,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KALAMA": {
+        "locationCode": 802,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KELSO": {
+        "locationCode": 803,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LONGVIEW": {
+        "locationCode": 804,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WOODLAND": {
+        "locationCode": 805,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DOUGLAS COUNTY": {
+        "locationCode": 900,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.014,
+        "rta": 0,
+        "totalTaxRate": 0.079,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BRIDGEPORT": {
+        "locationCode": 901,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.014,
+        "rta": 0,
+        "totalTaxRate": 0.079,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EAST WENATCHEE": {
+        "locationCode": 902,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MANSFIELD": {
+        "locationCode": 903,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.014,
+        "rta": 0,
+        "totalTaxRate": 0.079,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROCK ISLAND": {
+        "locationCode": 904,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WATERVILLE": {
+        "locationCode": 905,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DOUGLAS-PTBA": {
+        "locationCode": 909,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FERRY COUNTY": {
+        "locationCode": 1000,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "REPUBLIC": {
+        "locationCode": 1001,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FRANKLIN COUNTY": {
+        "locationCode": 1100,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CONNELL": {
+        "locationCode": 1101,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KAHLOTUS": {
+        "locationCode": 1102,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MESA": {
+        "locationCode": 1103,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PASCO": {
+        "locationCode": 1104,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FRANKLIN-PTBA": {
+        "locationCode": 1111,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GARFIELD COUNTY": {
+        "locationCode": 1200,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "POMEROY": {
+        "locationCode": 1201,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRANT COUNTY": {
+        "locationCode": 1300,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COULEE": {
+        "locationCode": 1301,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ELECTRIC": {
+        "locationCode": 1302,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EPHRATA": {
+        "locationCode": 1303,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GEORGE": {
+        "locationCode": 1304,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRAND COULEE": {
+        "locationCode": 1305,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HARTLINE": {
+        "locationCode": 1306,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KRUPP": {
+        "locationCode": 1307,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MATTAWA": {
+        "locationCode": 1308,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MOSES LAKE": {
+        "locationCode": 1309,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "QUINCY": {
+        "locationCode": 1310,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROYAL": {
+        "locationCode": 1311,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SOAP LAKE": {
+        "locationCode": 1312,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WARDEN": {
+        "locationCode": 1313,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WILSON CREEK": {
+        "locationCode": 1315,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLVILLE TRIBES - MOSES LAKE": {
+        "locationCode": 1329,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRAYS HARBOR COUNTY": {
+        "locationCode": 1400,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ABERDEEN": {
+        "locationCode": 1401,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0268,
+        "rta": 0,
+        "totalTaxRate": 0.0918,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COSMOPOLIS": {
+        "locationCode": 1402,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ELMA": {
+        "locationCode": 1403,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HOQUIAM": {
+        "locationCode": 1404,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MCCLEARY": {
+        "locationCode": 1405,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MONTESANO": {
+        "locationCode": 1406,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OAKVILLE": {
+        "locationCode": 1407,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WESTPORT": {
+        "locationCode": 1408,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OCEAN SHORES": {
+        "locationCode": 1409,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS TRIBES - GRAYS HARBOR COUNTY": {
+        "locationCode": 1411,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS TRIBES - OAKVILLE": {
+        "locationCode": 1413,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ISLAND COUNTY": {
+        "locationCode": 1500,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COUPEVILLE": {
+        "locationCode": 1501,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LANGLEY": {
+        "locationCode": 1502,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OAK HARBOR": {
+        "locationCode": 1503,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "JEFFERSON COUNTY": {
+        "locationCode": 1600,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.03,
+        "rta": 0,
+        "totalTaxRate": 0.095,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PORT TOWNSEND": {
+        "locationCode": 1601,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.03,
+        "rta": 0,
+        "totalTaxRate": 0.095,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUQUAMISH TRIBE - JEFFERSON COUNTY": {
+        "locationCode": 1603,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.03,
+        "rta": 0,
+        "totalTaxRate": 0.095,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "JAMESTOWN TRIBE - JEFFERSON COUNTY": {
+        "locationCode": 1605,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.03,
+        "rta": 0,
+        "totalTaxRate": 0.095,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KING COUNTY RTA": {
+        "locationCode": 1700,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ALGONA": {
+        "locationCode": 1701,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "AUBURN/KING RTA": {
+        "locationCode": 1702,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0411,
+        "rta": 0,
+        "totalTaxRate": 0.1061,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BEAUX ARTS VILLAGE": {
+        "locationCode": 1703,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BELLEVUE RTA": {
+        "locationCode": 1704,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BLACK DIAMOND": {
+        "locationCode": 1705,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0261,
+        "rta": 0,
+        "totalTaxRate": 0.0911,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BOTHELL/KING": {
+        "locationCode": 1706,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CARNATION": {
+        "locationCode": 1707,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLYDE HILL": {
+        "locationCode": 1708,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DES MOINES": {
+        "locationCode": 1709,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DUVALL": {
+        "locationCode": 1710,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0281,
+        "rta": 0,
+        "totalTaxRate": 0.0931,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ENUMCLAW": {
+        "locationCode": 1711,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0261,
+        "rta": 0,
+        "totalTaxRate": 0.0911,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COVINGTON": {
+        "locationCode": 1712,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0291,
+        "rta": 0,
+        "totalTaxRate": 0.0941,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HUNTS POINT": {
+        "locationCode": 1713,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ISSAQUAH RTA": {
+        "locationCode": 1714,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0411,
+        "rta": 0,
+        "totalTaxRate": 0.1061,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KENT RTA": {
+        "locationCode": 1715,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KIRKLAND": {
+        "locationCode": 1716,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LAKE FOREST PARK": {
+        "locationCode": 1717,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MEDINA": {
+        "locationCode": 1718,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MERCER ISLAND": {
+        "locationCode": 1719,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MAPLE VALLEY": {
+        "locationCode": 1720,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0271,
+        "rta": 0,
+        "totalTaxRate": 0.0921,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NORMANDY PARK": {
+        "locationCode": 1721,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NORTH BEND": {
+        "locationCode": 1722,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0281,
+        "rta": 0,
+        "totalTaxRate": 0.0931,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PACIFIC/KING": {
+        "locationCode": 1723,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "REDMOND RTA": {
+        "locationCode": 1724,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RENTON RTA": {
+        "locationCode": 1725,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0411,
+        "rta": 0,
+        "totalTaxRate": 0.1061,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SEATTLE": {
+        "locationCode": 1726,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0416,
+        "rta": 0,
+        "totalTaxRate": 0.1066,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SKYKOMISH": {
+        "locationCode": 1727,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOQUALMIE": {
+        "locationCode": 1728,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0291,
+        "rta": 0,
+        "totalTaxRate": 0.0941,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TUKWILA": {
+        "locationCode": 1729,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "YARROW POINT": {
+        "locationCode": 1730,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MILTON/KING": {
+        "locationCode": 1731,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FEDERAL WAY": {
+        "locationCode": 1732,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SEATAC": {
+        "locationCode": 1733,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BURIEN": {
+        "locationCode": 1734,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WOODINVILLE RTA": {
+        "locationCode": 1735,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NEWCASTLE": {
+        "locationCode": 1736,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SHORELINE": {
+        "locationCode": 1737,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0411,
+        "rta": 0,
+        "totalTaxRate": 0.1061,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KENMORE": {
+        "locationCode": 1738,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SAMMAMISH RTA": {
+        "locationCode": 1739,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - FEDERAL WAY": {
+        "locationCode": 1741,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0401,
+        "rta": 0,
+        "totalTaxRate": 0.1051,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SEATTLE CPDA QUALIFIED STADIUM": {
+        "locationCode": 1790,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0416,
+        "rta": 0,
+        "totalTaxRate": 0.1066,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KITSAP COUNTY": {
+        "locationCode": 1800,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BREMERTON": {
+        "locationCode": 1801,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PORT ORCHARD": {
+        "locationCode": 1802,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "POULSBO": {
+        "locationCode": 1803,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BAINBRIDGE ISLAND": {
+        "locationCode": 1804,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUQUAMISH TRIBE - KITSAP COUNTY": {
+        "locationCode": 1805,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUQUAMISH TRIBE - BREMERTON": {
+        "locationCode": 1807,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KITTITAS COUNTY": {
+        "locationCode": 1900,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CLE ELUM": {
+        "locationCode": 1901,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ELLENSBURG": {
+        "locationCode": 1902,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KITTITAS": {
+        "locationCode": 1903,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROSLYN": {
+        "locationCode": 1904,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SOUTH CLE ELUM": {
+        "locationCode": 1905,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KLICKITAT COUNTY": {
+        "locationCode": 2000,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.011,
+        "rta": 0,
+        "totalTaxRate": 0.076,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BINGEN": {
+        "locationCode": 2001,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GOLDENDALE": {
+        "locationCode": 2002,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WHITE SALMON": {
+        "locationCode": 2003,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LEWIS COUNTY": {
+        "locationCode": 2100,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CENTRALIA": {
+        "locationCode": 2101,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS": {
+        "locationCode": 2102,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MORTON": {
+        "locationCode": 2103,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MOSSYROCK": {
+        "locationCode": 2104,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NAPAVINE": {
+        "locationCode": 2105,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.016,
+        "rta": 0,
+        "totalTaxRate": 0.081,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PE ELL": {
+        "locationCode": 2106,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TOLEDO": {
+        "locationCode": 2107,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "VADER": {
+        "locationCode": 2108,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WINLOCK": {
+        "locationCode": 2109,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS TRIBES - LEWIS COUNTY": {
+        "locationCode": 2111,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LINCOLN COUNTY": {
+        "locationCode": 2200,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ALMIRA": {
+        "locationCode": 2201,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CRESTON": {
+        "locationCode": 2202,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DAVENPORT": {
+        "locationCode": 2203,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HARRINGTON": {
+        "locationCode": 2204,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ODESSA": {
+        "locationCode": 2205,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "REARDAN": {
+        "locationCode": 2206,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPRAGUE": {
+        "locationCode": 2207,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WILBUR": {
+        "locationCode": 2208,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MASON COUNTY": {
+        "locationCode": 2300,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SHELTON": {
+        "locationCode": 2301,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SQUAXIN ISLAND TRIBE - MASON COUNTY": {
+        "locationCode": 2303,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OKANOGAN COUNTY": {
+        "locationCode": 2400,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BREWSTER": {
+        "locationCode": 2401,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CONCONULLY": {
+        "locationCode": 2402,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COULEE DAM": {
+        "locationCode": 2403,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ELMER": {
+        "locationCode": 2404,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NESPELEM": {
+        "locationCode": 2405,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OKANOGAN": {
+        "locationCode": 2406,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OMAK": {
+        "locationCode": 2407,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OROVILLE": {
+        "locationCode": 2408,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PATEROS": {
+        "locationCode": 2409,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RIVERSIDE": {
+        "locationCode": 2410,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TONASKET": {
+        "locationCode": 2411,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TWISP": {
+        "locationCode": 2412,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WINTHROP": {
+        "locationCode": 2413,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OKANOGAN-PTBA": {
+        "locationCode": 2424,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLVILLE TRIBES - OKANOGAN COUNTY": {
+        "locationCode": 2425,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLVILLE TRIBES - OKANOGAN-PTBA": {
+        "locationCode": 2427,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PACIFIC COUNTY": {
+        "locationCode": 2500,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ILWACO": {
+        "locationCode": 2501,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LONG BEACH": {
+        "locationCode": 2502,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RAYMOND": {
+        "locationCode": 2503,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SOUTH BEND": {
+        "locationCode": 2504,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PEND OREILLE COUNTY": {
+        "locationCode": 2600,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CUSICK": {
+        "locationCode": 2601,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "IONE": {
+        "locationCode": 2602,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "METALINE": {
+        "locationCode": 2603,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "METALINE FALLS": {
+        "locationCode": 2604,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NEWPORT": {
+        "locationCode": 2605,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KALISPEL TRIBE - PEND OREILLE COUNTY": {
+        "locationCode": 2607,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE COUNTY RTA": {
+        "locationCode": 2700,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BONNEY LAKE RTA": {
+        "locationCode": 2701,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.032,
+        "rta": 0,
+        "totalTaxRate": 0.097,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BUCKLEY": {
+        "locationCode": 2702,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CARBONADO": {
+        "locationCode": 2703,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DUPONT": {
+        "locationCode": 2704,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.032,
+        "rta": 0,
+        "totalTaxRate": 0.097,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EATONVILLE": {
+        "locationCode": 2705,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FIFE": {
+        "locationCode": 2706,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FIRCREST": {
+        "locationCode": 2707,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GIG HARBOR": {
+        "locationCode": 2708,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MILTON/PIERCE": {
+        "locationCode": 2709,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ORTING": {
+        "locationCode": 2710,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.032,
+        "rta": 0,
+        "totalTaxRate": 0.097,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP": {
+        "locationCode": 2711,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROY": {
+        "locationCode": 2712,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RUSTON": {
+        "locationCode": 2713,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SOUTH PRAIRIE": {
+        "locationCode": 2714,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STEILACOOM": {
+        "locationCode": 2715,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUMNER": {
+        "locationCode": 2716,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.032,
+        "rta": 0,
+        "totalTaxRate": 0.097,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TACOMA": {
+        "locationCode": 2717,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.04,
+        "rta": 0,
+        "totalTaxRate": 0.105,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WILKESON": {
+        "locationCode": 2718,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "UNIVERSITY PLACE": {
+        "locationCode": 2719,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EDGEWOOD": {
+        "locationCode": 2720,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LAKEWOOD": {
+        "locationCode": 2721,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PACIFIC/PIERCE": {
+        "locationCode": 2723,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "AUBURN/PIERCE": {
+        "locationCode": 2724,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0391,
+        "rta": 0,
+        "totalTaxRate": 0.1041,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - PIERCE COUNTY RTA": {
+        "locationCode": 2725,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE-PTBA RTA": {
+        "locationCode": 2727,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - LAKEWOOD": {
+        "locationCode": 2731,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - PUYALLUP": {
+        "locationCode": 2733,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.038,
+        "rta": 0,
+        "totalTaxRate": 0.103,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - FIFE": {
+        "locationCode": 2735,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - MILTON": {
+        "locationCode": 2737,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - EDGEWOOD": {
+        "locationCode": 2739,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - TACOMA": {
+        "locationCode": 2741,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.04,
+        "rta": 0,
+        "totalTaxRate": 0.105,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - PIERCE COUNTY PTBA RTA": {
+        "locationCode": 2745,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.037,
+        "rta": 0,
+        "totalTaxRate": 0.102,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE PTBA - HBZ": {
+        "locationCode": 2787,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GIG HARBOR HBZ": {
+        "locationCode": 2788,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE NON-RTA HBZ": {
+        "locationCode": 2789,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SAN JUAN COUNTY": {
+        "locationCode": 2800,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0185,
+        "rta": 0,
+        "totalTaxRate": 0.0835,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FRIDAY HARBOR": {
+        "locationCode": 2801,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0215,
+        "rta": 0,
+        "totalTaxRate": 0.0865,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LUMMI NATION - SAN JUAN COUNTY": {
+        "locationCode": 2803,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0185,
+        "rta": 0,
+        "totalTaxRate": 0.0835,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SKAGIT COUNTY": {
+        "locationCode": 2900,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ANACORTES": {
+        "locationCode": 2901,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BURLINGTON": {
+        "locationCode": 2902,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CONCRETE": {
+        "locationCode": 2903,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HAMILTON": {
+        "locationCode": 2904,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LA CONNER": {
+        "locationCode": 2905,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LYMAN": {
+        "locationCode": 2906,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MOUNT VERNON": {
+        "locationCode": 2907,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SEDRO WOOLLEY": {
+        "locationCode": 2908,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SWINOMISH TRIBE - SKAGIT COUNTY": {
+        "locationCode": 2909,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SWINOMISH TRIBE - LA CONNER": {
+        "locationCode": 2911,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SKAGIT-PTBA": {
+        "locationCode": 2929,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SWINOMISH TRIBE - SKAGIT - PTBA": {
+        "locationCode": 2931,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.022,
+        "rta": 0,
+        "totalTaxRate": 0.087,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SKAMANIA COUNTY": {
+        "locationCode": 3000,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NORTH BONNEVILLE": {
+        "locationCode": 3001,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.012,
+        "rta": 0,
+        "totalTaxRate": 0.077,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STEVENSON": {
+        "locationCode": 3002,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOHOMISH COUNTY RTA": {
+        "locationCode": 3100,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ARLINGTON": {
+        "locationCode": 3101,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BRIER": {
+        "locationCode": 3102,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.041,
+        "rta": 0,
+        "totalTaxRate": 0.106,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DARRINGTON": {
+        "locationCode": 3103,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EDMONDS": {
+        "locationCode": 3104,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.043,
+        "rta": 0,
+        "totalTaxRate": 0.108,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EVERETT RTA": {
+        "locationCode": 3105,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.035,
+        "rta": 0,
+        "totalTaxRate": 0.1,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GOLD BAR": {
+        "locationCode": 3106,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRANITE FALLS": {
+        "locationCode": 3107,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "INDEX": {
+        "locationCode": 3108,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LAKE STEVENS": {
+        "locationCode": 3109,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LYNNWOOD": {
+        "locationCode": 3110,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.043,
+        "rta": 0,
+        "totalTaxRate": 0.108,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MARYSVILLE": {
+        "locationCode": 3111,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MONROE": {
+        "locationCode": 3112,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MOUNTLAKE TERRACE": {
+        "locationCode": 3113,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.041,
+        "rta": 0,
+        "totalTaxRate": 0.106,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MUKILTEO": {
+        "locationCode": 3114,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.042,
+        "rta": 0,
+        "totalTaxRate": 0.107,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOHOMISH": {
+        "locationCode": 3115,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STANWOOD": {
+        "locationCode": 3116,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.03,
+        "rta": 0,
+        "totalTaxRate": 0.095,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SULTAN": {
+        "locationCode": 3117,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WOODWAY": {
+        "locationCode": 3118,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.042,
+        "rta": 0,
+        "totalTaxRate": 0.107,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MILL CREEK": {
+        "locationCode": 3119,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.042,
+        "rta": 0,
+        "totalTaxRate": 0.107,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BOTHELL/SNOHOMISH": {
+        "locationCode": 3120,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.041,
+        "rta": 0,
+        "totalTaxRate": 0.106,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TULALIP TRIBES - MARYSVILLE": {
+        "locationCode": 3121,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STILLAGUAMISH TRIBE - ARLINGTON": {
+        "locationCode": 3123,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.029,
+        "rta": 0,
+        "totalTaxRate": 0.094,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STILLAGUAMISH TRIBE - MARYSVILLE": {
+        "locationCode": 3125,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.031,
+        "rta": 0,
+        "totalTaxRate": 0.096,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOHOMISH-PTBA RTA": {
+        "locationCode": 3131,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.041,
+        "rta": 0,
+        "totalTaxRate": 0.106,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPOKANE COUNTY": {
+        "locationCode": 3200,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "AIRWAY HEIGHTS": {
+        "locationCode": 3201,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHENEY": {
+        "locationCode": 3202,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "DEER PARK": {
+        "locationCode": 3203,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FAIRFIELD": {
+        "locationCode": 3204,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LATAH": {
+        "locationCode": 3205,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MEDICAL LAKE": {
+        "locationCode": 3206,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MILLWOOD": {
+        "locationCode": 3207,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROCKFORD": {
+        "locationCode": 3208,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPANGLE": {
+        "locationCode": 3209,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPOKANE": {
+        "locationCode": 3210,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WAVERLY": {
+        "locationCode": 3211,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LIBERTY LAKE": {
+        "locationCode": 3212,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPOKANE VALLEY": {
+        "locationCode": 3213,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KALISPEL TRIBE - AIRWAY HEIGHTS": {
+        "locationCode": 3215,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPOKANE-PTBA": {
+        "locationCode": 3232,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STEVENS COUNTY": {
+        "locationCode": 3300,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEWELAH": {
+        "locationCode": 3301,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLVILLE": {
+        "locationCode": 3302,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KETTLE FALLS": {
+        "locationCode": 3303,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MARCUS": {
+        "locationCode": 3304,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NORTHPORT": {
+        "locationCode": 3305,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SPRINGDALE": {
+        "locationCode": 3306,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "THURSTON COUNTY": {
+        "locationCode": 3400,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BUCODA": {
+        "locationCode": 3401,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LACEY": {
+        "locationCode": 3402,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0331,
+        "rta": 0,
+        "totalTaxRate": 0.0981,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OLYMPIA": {
+        "locationCode": 3403,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0351,
+        "rta": 0,
+        "totalTaxRate": 0.1001,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RAINIER": {
+        "locationCode": 3404,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TENINO": {
+        "locationCode": 3405,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0201,
+        "rta": 0,
+        "totalTaxRate": 0.0851,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TUMWATER": {
+        "locationCode": 3406,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0331,
+        "rta": 0,
+        "totalTaxRate": 0.0981,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "YELM": {
+        "locationCode": 3407,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0311,
+        "rta": 0,
+        "totalTaxRate": 0.0961,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS TRIBES - THURSTON COUNTY": {
+        "locationCode": 3409,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CHEHALIS TRIBES - TUMWATER": {
+        "locationCode": 3411,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0331,
+        "rta": 0,
+        "totalTaxRate": 0.0981,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SQUAXIN ISLAND TRIBE - THURSTON COUNTY": {
+        "locationCode": 3413,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - THURSTON COUNTY": {
+        "locationCode": 3415,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0191,
+        "rta": 0,
+        "totalTaxRate": 0.0841,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - THURSTON COUNTY PTBA": {
+        "locationCode": 3417,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0311,
+        "rta": 0,
+        "totalTaxRate": 0.0961,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - LACEY": {
+        "locationCode": 3419,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0331,
+        "rta": 0,
+        "totalTaxRate": 0.0981,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SQUAXIN ISLAND TRIBE - TUMWATER": {
+        "locationCode": 3421,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0331,
+        "rta": 0,
+        "totalTaxRate": 0.0981,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "THURSTON-PTBA": {
+        "locationCode": 3434,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0311,
+        "rta": 0,
+        "totalTaxRate": 0.0961,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WAHKIAKUM COUNTY": {
+        "locationCode": 3500,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.013,
+        "rta": 0,
+        "totalTaxRate": 0.078,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "CATHLAMET": {
+        "locationCode": 3501,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.013,
+        "rta": 0,
+        "totalTaxRate": 0.078,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WALLA WALLA COUNTY": {
+        "locationCode": 3600,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLLEGE PLACE": {
+        "locationCode": 3601,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.025,
+        "rta": 0,
+        "totalTaxRate": 0.09,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PRESCOTT": {
+        "locationCode": 3602,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WAITSBURG": {
+        "locationCode": 3603,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WALLA WALLA": {
+        "locationCode": 3604,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WALLA WALLA-PTBA": {
+        "locationCode": 3636,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WHATCOM COUNTY": {
+        "locationCode": 3700,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BELLINGHAM": {
+        "locationCode": 3701,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BLAINE": {
+        "locationCode": 3702,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EVERSON": {
+        "locationCode": 3703,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FERNDALE": {
+        "locationCode": 3704,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LYNDEN": {
+        "locationCode": 3705,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.028,
+        "rta": 0,
+        "totalTaxRate": 0.093,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NOOKSACK": {
+        "locationCode": 3706,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUMAS": {
+        "locationCode": 3707,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LUMMI NATION - FERNDALE": {
+        "locationCode": 3709,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.026,
+        "rta": 0,
+        "totalTaxRate": 0.091,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LUMMI NATION - WHATCOM COUNTY": {
+        "locationCode": 3711,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LUMMI NATION - BELLINGHAM": {
+        "locationCode": 3713,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WHATCOM-PTBA": {
+        "locationCode": 3737,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LUMMI NATION - WHATCOM-PTBA": {
+        "locationCode": 3739,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.024,
+        "rta": 0,
+        "totalTaxRate": 0.089,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WHITMAN COUNTY": {
+        "locationCode": 3800,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ALBION": {
+        "locationCode": 3801,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLFAX": {
+        "locationCode": 3802,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "COLTON": {
+        "locationCode": 3803,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ENDICOTT": {
+        "locationCode": 3804,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "FARMINGTON": {
+        "locationCode": 3805,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GARFIELD": {
+        "locationCode": 3806,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LA CROSSE": {
+        "locationCode": 3807,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "LAMONT": {
+        "locationCode": 3808,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MALDEN": {
+        "locationCode": 3809,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "OAKESDALE": {
+        "locationCode": 3810,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PALOUSE": {
+        "locationCode": 3811,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PULLMAN": {
+        "locationCode": 3812,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ROSALIA": {
+        "locationCode": 3813,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ST. JOHN": {
+        "locationCode": 3814,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TEKOA": {
+        "locationCode": 3815,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "UNIONTOWN": {
+        "locationCode": 3816,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "YAKIMA COUNTY": {
+        "locationCode": 3900,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRANDVIEW": {
+        "locationCode": 3901,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "GRANGER": {
+        "locationCode": 3902,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "HARRAH": {
+        "locationCode": 3903,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MABTON": {
+        "locationCode": 3904,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "MOXEE": {
+        "locationCode": 3905,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NACHES": {
+        "locationCode": 3906,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SELAH": {
+        "locationCode": 3907,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SUNNYSIDE": {
+        "locationCode": 3908,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.019,
+        "rta": 0,
+        "totalTaxRate": 0.084,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TIETON": {
+        "locationCode": 3909,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TOPPENISH": {
+        "locationCode": 3910,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "UNION GAP": {
+        "locationCode": 3911,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.02,
+        "rta": 0,
+        "totalTaxRate": 0.085,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WAPATO": {
+        "locationCode": 3912,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "YAKIMA": {
+        "locationCode": 3913,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ZILLAH": {
+        "locationCode": 3914,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KING COUNTY NON-RTA": {
+        "locationCode": 4000,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "AUBURN/KING NON-RTA": {
+        "locationCode": 4002,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0271,
+        "rta": 0,
+        "totalTaxRate": 0.0921,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BELLEVUE NON-RTA": {
+        "locationCode": 4004,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "ISSAQUAH NON-RTA": {
+        "locationCode": 4014,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0271,
+        "rta": 0,
+        "totalTaxRate": 0.0921,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "KENT NON-RTA": {
+        "locationCode": 4015,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0261,
+        "rta": 0,
+        "totalTaxRate": 0.0911,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "REDMOND NON-RTA": {
+        "locationCode": 4024,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0261,
+        "rta": 0,
+        "totalTaxRate": 0.0911,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "RENTON NON-RTA": {
+        "locationCode": 4025,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0271,
+        "rta": 0,
+        "totalTaxRate": 0.0921,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "WOODINVILLE NON-RTA": {
+        "locationCode": 4035,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0261,
+        "rta": 0,
+        "totalTaxRate": 0.0911,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NEWCASTLE NON-RTA": {
+        "locationCode": 4036,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SAMMAMISH NON-RTA": {
+        "locationCode": 4039,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.0251,
+        "rta": 0,
+        "totalTaxRate": 0.0901,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE COUNTY NON-RTA": {
+        "locationCode": 4100,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "BONNEY LAKE NON-RTA": {
+        "locationCode": 4101,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.018,
+        "rta": 0,
+        "totalTaxRate": 0.083,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "NISQUALLY TRIBE - PIERCE COUNTY NON-RTA": {
+        "locationCode": 4103,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PUYALLUP TRIBE - PIERCE COUNTY NON RTA": {
+        "locationCode": 4105,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.017,
+        "rta": 0,
+        "totalTaxRate": 0.082,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "PIERCE-PTBA NON-RTA": {
+        "locationCode": 4127,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.023,
+        "rta": 0,
+        "totalTaxRate": 0.088,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOHOMISH COUNTY NON-RTA": {
+        "locationCode": 4200,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STILLAGUAMISH TRIBE - SNOHOMISH COUNTY NON-RTA": {
+        "locationCode": 4201,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.015,
+        "rta": 0,
+        "totalTaxRate": 0.08,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "EVERETT NON-RTA": {
+        "locationCode": 4205,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.021,
+        "rta": 0,
+        "totalTaxRate": 0.086,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "SNOHOMISH-PTBA NON-RTA": {
+        "locationCode": 4231,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "TULALIP TRIBES - SNOHOMISH-PTBA NON-RTA": {
+        "locationCode": 4233,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      },
+      "STILLAGUAMISH TRIBE - SNOHOMISH-PTBA NON-RTA": {
+        "locationCode": 4237,
+        "stateTaxRate": 0.065,
+        "localTaxRate": 0.027,
+        "rta": 0,
+        "totalTaxRate": 0.092,
+        "effectiveDate": "20270101",
+        "expirationDate": "20270331"
+      }
     }
 ];
