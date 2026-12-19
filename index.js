@@ -8,27 +8,25 @@
 const allRates = require('./taxrates.js');
 const request = require('superagent');
 const zipcodes = require('zipcodes');
-let timestamp = + new Date();
-let taxrates = null;
 const debug = 0;
 
-//if (debug) timestamp = + new Date('2019-09-02T07:00:00.000Z');
+// The table in force at `timestamp`: the first one not yet expired, else the latest.
+// Chosen per call, so a long-running process moves to the new quarter's rates without a restart.
+function ratesAt (timestamp) {
+    const i = allRates.findIndex(rate => rate.expires && (+ new Date(rate.expires)) > timestamp);
+    if (debug) console.log('Using tax rate table #', i);
+    return i === -1 ? allRates[allRates.length - 1] : allRates[i];
+}
 
-// Find correct rate by expires
-allRates.forEach((rate, i) => {
-    if (rate.expires && (+ new Date(rate.expires)) > timestamp && !taxrates) {
-        if (debug) console.log('Using tax rate table #', i, '- Expires', rate.expires);
-        taxrates = rate;
-    }
-});
-
-// Fallback to latest table if all tables have expired
-if (!taxrates) taxrates = allRates[allRates.length - 1];
+// Table in force when the module loaded (kept for the `taxRates` export).
+const taxRatesAtLoad = ratesAt(+ new Date());
 
 /**
  * Calculate tax for a given order
  */
 function taxForOrder (params, cb) {
+    const timestamp = + new Date();
+    const taxrates = ratesAt(timestamp);
     let { zip, amount, mapquestKey } = params;
 
     if (!zip) {
@@ -193,7 +191,7 @@ function taxForOrder (params, cb) {
 
 
 module.exports = {
-    taxRates: taxrates,
+    taxRates: taxRatesAtLoad,
     allRates: allRates,
     taxForOrder: taxForOrder
 };
